@@ -1,0 +1,4 @@
+seed: 1234
+max_steps: 1000
+planner: placeholder_zero_action
+llm_enabled: false

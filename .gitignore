@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+obj_dir/
+build/
+tmp/
+*.vcd
+*.fst
+*.tar
+experiments/logs/
+experiments/results/

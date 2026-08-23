@@ -1,0 +1,12 @@
+.venv
+.git
+.gitignore
+__pycache__
+*.pyc
+experiments/logs
+experiments/results
+obj_dir
+tmp
+*.vcd
+*.fst
+*.tar
